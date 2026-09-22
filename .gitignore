@@ -1,0 +1,7 @@
+.godot/
+logs/*
+!logs/.gitkeep
+*.tmp
+tools/godot/*.exe
+game/assets/converted_spine/
+game/assets/story_spine_modified/

@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/scripts/story/story_viewer.gd" id="1_kiq7i"]
+[ext_resource type="Script" path="res://game/scripts/story/story_debug_panel.gd" id="2_thg2t"]
+
+[node name="StoryViewer" type="Control" unique_id=650063826]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kiq7i")
+
+[node name="DebugOverlay" type="CanvasLayer" parent="." unique_id=451934794]
+layer = 100
+
+[node name="DebugPanel" type="PanelContainer" parent="DebugOverlay" unique_id=1508055081]
+script = ExtResource("2_thg2t")
