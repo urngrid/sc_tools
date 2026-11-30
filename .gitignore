@@ -5,3 +5,5 @@ logs/*
 tools/godot/*.exe
 game/assets/converted_spine/
 game/assets/story_spine_modified/
+/temp/
+__pycache__/

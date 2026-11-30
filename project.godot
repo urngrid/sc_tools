@@ -13,6 +13,7 @@ config_version=5
 config/name="SC Tools"
 run/main_scene="res://app/launcher.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://app/icon.png"
 
 [autoload]
 

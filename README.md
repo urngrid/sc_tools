@@ -2,7 +2,7 @@
 
 独立 Godot 4.6.2 工具项目。双击 `start.cmd` 启动，或在 Godot 中导入本目录的 `project.godot`。
 
-主界面提供 Spine Viewer、Story Viewer 和四个预留入口。两个工具使用原生独立窗口，可以同时打开；重复点击入口会激活已打开的窗口。关闭工具或使用顶层返回只关闭该工具，关闭主界面退出整个应用。
+主界面提供 Spine Viewer、Story Viewer、Catalog 和三个预留入口。三个工具使用原生独立窗口，可以同时打开；重复点击入口会激活已打开的窗口。关闭工具或使用顶层返回只关闭该工具，关闭主界面退出整个应用。
 
 ## 模块与界面
 
@@ -16,6 +16,10 @@
 剧情选择按“卡牌／活动 → 章节”展示。Produce／Support 按剧情 ID 的 2／3 前缀区分；图标通过 CommuList 的 enzaId 关联到 `images/content/idols/icon` 或 `images/content/support_idols/icon`。马拉松活动按 albumId 五位补零匹配 `images/content/produce_marathons/album_banner`。特殊活动不套用同号马拉松 banner，缺图时仍能浏览和播放。
 
 `support_skills/<角色>/...` 统一归类为支援技能剧情，保留每份原始文件。阅读记录也使用同一分类规则，并在卡牌／活动父节点显示图片；旧自动目录标签会更新，自定义标签保留。
+
+## 卡牌与资料管理
+
+从启动器打开 **Catalog** 浏览卡池日历，通过 **全局更新** 预检和提交 AI 生成的 JSON。字段说明、命令行用法和资料归放见 [sc_catalog/README.md](sc_catalog/README.md)。
 
 ## 资源
 
@@ -37,9 +41,14 @@ Story 菜单可配置资源目录。配置、阅读记录和缓存存放在 SC T
 .\tools\godot\Godot_v4.6.2-stable_win64_console.exe --headless --editor --path . --import --quit
 .\tools\godot\Godot_v4.6.2-stable_win64_console.exe --headless --path . --script res://tools/godot/check_project.gd
 .\tools\godot\Godot_v4.6.2-stable_win64_console.exe --path . --script res://tools/godot/test_tool_windows.gd --quit-after 800
+.\tools\godot\Godot_v4.6.2-stable_win64_console.exe --headless --path . --script res://tools/godot/test_card_catalog.gd
 .\tools\godot\Godot_v4.6.2-stable_win64_console.exe --path . --script res://tools/godot/test_story_catalog_ui.gd --quit-after 5000
 .\tools\godot\Godot_v4.6.2-stable_win64_console.exe --headless --path . --script res://tools/godot/test_story_viewer.gd --quit-after 5000
 .\tools\godot\Godot_v4.6.2-stable_win64_console.exe --path . --script res://tools/godot/test_story_media.gd --quit-after 5000
 ```
 
 截图与验证日志输出到 `logs/`。目录测试使用独立的测试 catalog；剧情播放回归会在 SC Tools 用户配置中记录最后打开的测试剧情。
+
+## 项目知识库
+
+项目级知识文档位于 [project_knowledge/](project_knowledge/)。

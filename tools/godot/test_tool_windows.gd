@@ -30,8 +30,8 @@ func _run() -> void:
 	root.add_child(launcher)
 	await process_frame
 	await capture(root, "launcher.png")
-	check(launcher._buttons.size() == 6, "two viewers and four reserved entries")
-	check(launcher._buttons.reserved_1.disabled, "reserved entry is disabled")
+	check(launcher._buttons.size() == 6, "three tools and three reserved entries")
+	check(not launcher._buttons.catalog.disabled and launcher._buttons.reserved_2.disabled, "Catalog is enabled and reserved entries are disabled")
 	var original_size := root.size
 	launcher._buttons.spine.pressed.emit()
 	await process_frame

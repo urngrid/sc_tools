@@ -72,7 +72,7 @@ func open_tool(tool: Dictionary) -> Window:
 	window.name = str(id) + "Window"
 	window.title = str(tool.title) + " · SC Tools"
 	window.size = tool.get("size", Vector2i(1200, 800))
-	window.min_size = Vector2i(900, 640) if id == &"story" else Vector2i(640, 480)
+	window.min_size = tool.get("min_size", Vector2i(900, 640) if id == &"story" else Vector2i(640, 480))
 	window.transient = false
 	window.exclusive = false
 	window.visible = false
@@ -92,7 +92,7 @@ func open_tool(tool: Dictionary) -> Window:
 	var frame := get_window().get_size_with_decorations() - get_window().size
 	var inset := get_window().position - get_window().get_position_with_decorations()
 	var initial := Placement.centered(window.size + frame, _areas[_main_screen()], windows.size() - 1)
-	var saved: Variant = _settings.get_value(str(id), "rect", null)
+	var saved: Variant = _settings.get_value(str(id), "rect", Rect2i())
 	if saved is Rect2i and saved.size.x > 0 and saved.size.y > 0:
 		var saved_screen := Placement.screen_for(saved, _areas)
 		if saved_screen >= 0:

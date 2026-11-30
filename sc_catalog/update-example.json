@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "batch_id": "example-2026-02",
+  "updates": [
+    {
+      "kind": "calendar_update",
+      "id": "example-update-2026-02-late",
+      "data": {
+        "title": "示例定例更新 · 2026 年 2 月下旬",
+        "date": "2026-02-21",
+        "month": "2026-02",
+        "slot": "late",
+        "sources": [{"label": "示例来源", "reference": "替换为已核实的游戏定例更新日"}]
+      }
+    },
+    {
+      "kind": "pool",
+      "id": "example-pool",
+      "data": {
+        "title": "示例卡池",
+        "start": "2026-02-21",
+        "end": "2026-02-28",
+        "entries": [
+          {"type": "P", "character": "愛依", "card_id": "example-card"},
+          {"type": "S", "character": "智代子"}
+        ],
+        "tags": ["示例"],
+        "sources": [{"label": "示例来源", "reference": "替换为公告链接或工作表位置"}]
+      }
+    },
+    {
+      "kind": "card",
+      "id": "example-card",
+      "data": {
+        "title": "示例卡牌",
+        "character": "愛依",
+        "type": "P",
+        "released": "2026-02-21",
+        "sources": [{"label": "示例来源", "reference": "替换为已核实的来源"}]
+      }
+    },
+    {
+      "kind": "event",
+      "id": "example-event",
+      "data": {
+        "title": "示例活动",
+        "start": "2026-02-21",
+        "end": "2026-03-10",
+        "sources": [{"label": "示例来源", "reference": "替换为已核实的来源"}]
+      }
+    },
+    {
+      "kind": "asset",
+      "id": "example-asset",
+      "data": {
+        "title": "示例活动美术",
+        "event_id": "example-event",
+        "local_path": "events/example/banner.png",
+        "sources": [{"label": "示例来源", "reference": "替换为已核实的来源"}]
+      }
+    }
+  ]
+}
